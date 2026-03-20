@@ -6,7 +6,7 @@ of Steel Alloys Using Chemical Composition"**
 
 ## Dataset
 Steel Strength Data 2018 — available on Kaggle:
-https://www.kaggle.com/datasets/...
+https://www.kaggle.com/datasets/Steel Strength Data 2018
 
 ## Requirements
 - Python 3.9+
